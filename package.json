@@ -1,0 +1,15 @@
+{
+  "name": "duskbound-server",
+  "version": "1.0.0",
+  "description": "WebSocket-сервер для онлайн-дуэлей Duskbound",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  }
+}
